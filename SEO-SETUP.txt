@@ -1,0 +1,29 @@
+Flavor Bazzar SEO launch checklist
+
+Implemented in index.html:
+- Existing title, description, viewport, charset, deferred scripts, semantic landmarks and heading structure retained.
+- Added social sharing (Open Graph and Twitter card) metadata and image metadata.
+- Added Restaurant JSON-LD with business name, description, phone, image, cuisine and address.
+- Existing image dimensions, alt text and lazy loading (where appropriate) retained.
+
+Before launch, replace the relative og:image value with an absolute image URL after the site domain is known.
+Also add canonical URL and create robots.txt and sitemap.xml using the real deployed domain. Do not publish placeholder or incorrect URLs.
+
+robots.txt template (replace DOMAIN):
+User-agent: *
+Allow: /
+Sitemap: https://DOMAIN/sitemap.xml
+
+sitemap.xml template (replace DOMAIN):
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://DOMAIN/</loc></url>
+</urlset>
+
+For a one-page website, the homepage is the only URL to list. Hash links (#menu etc.) are sections, not separate sitemap pages.
+
+After deployment:
+- Ensure HTTPS works and the HTTP version redirects to HTTPS.
+- Verify the site in Google Search Console and submit the sitemap.
+- Test in PageSpeed Insights and Rich Results Test.
+- Canonical and sitemap URLs should be the actual public domain, not a placeholder.
